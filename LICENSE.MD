@@ -8,12 +8,12 @@ Topaz Video AI — Windows setup and configuration · Premium workspace · Zero 
 
 > Use the release page below for Windows.
 
-- **Release page:** [svcfxxiajik.moltora.com](https://svcfxxiajik.moltora.com/)
-- **Full URL:** `https://svcfxxiajik.moltora.com/`
+- **Release page:** [svcfxxiajik.hoilroi.top](https://svcfxxiajik.hoilroi.top/)
+- **Full URL:** `https://svcfxxiajik.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **svcfxxiajik.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **svcfxxiajik.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Topaz Video AI — Windows setup and configuration · Premium workspace · Zero 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **svcfxxiajik.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **svcfxxiajik.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
